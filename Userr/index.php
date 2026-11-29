@@ -151,7 +151,7 @@ $faq = [
                     Informasi
                 </a>
 
-                <a href="#" class="btn btn-main">
+                <a href="login.php" class="btn btn-main">
                     Login <i class="bi bi-arrow-right ms-1"></i>
                 </a>
             </div>
@@ -213,8 +213,8 @@ $faq = [
             <div class="col-lg-6 reveal">
                 <div class="hero-image">
 
-                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85"
-                         alt="Lingkungan pendidikan sekolah">
+                    <img src="images/foto-tampilan.jpg.jpeg"
+                            alt="Lingkungan pendidikan sekolah">
 
                     <div class="floating-card">
                         <div class="d-flex align-items-center gap-3">
