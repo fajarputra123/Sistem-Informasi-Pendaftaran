@@ -1,0 +1,707 @@
+
+/* ==============================
+   GLOBAL
+================================= */
+
+:root {
+    --navy: #101d3a;
+    --blue: #2864f0;
+    --cyan: #36c9e8;
+    --light: #f5f8ff;
+    --text: #17243d;
+    --muted: #78849a;
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* ==============================
+   NAVBAR
+================================= */
+
+.navbar {
+    padding: 18px 0;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(15px);
+    transition: 0.3s;
+}
+
+.navbar.scrolled {
+    box-shadow: 0 5px 25px rgba(16, 29, 58, 0.08);
+    padding: 12px 0;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    color: white;
+    font-size: 21px;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -0.5px;
+}
+
+.brand-subtitle {
+    font-size: 10px;
+    color: #8995a9;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #5d6880;
+    margin: 0 8px;
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    color: var(--blue);
+}
+
+/* BUTTON */
+
+.btn-main {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: #174ed0;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(40, 100, 240, 0.25);
+}
+
+.btn-outline-main {
+    padding: 13px 23px;
+    border: 1px solid #dce5f5;
+    color: var(--navy);
+    border-radius: 12px;
+    font-weight: 700;
+    background: white;
+    transition: 0.3s;
+}
+
+.btn-outline-main:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.btn-white {
+    background: white;
+    color: var(--blue);
+    padding: 14px 25px;
+    border-radius: 12px;
+    font-weight: 800;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-white:hover {
+    transform: translateY(-3px);
+    background: #edf4ff;
+    color: var(--blue);
+}
+
+/* ==============================
+   HERO
+================================= */
+
+.hero {
+    position: relative;
+    padding: 145px 0 80px;
+    background:
+        radial-gradient(circle at 90% 10%, #dff8ff 0, transparent 30%),
+        radial-gradient(circle at 0% 100%, #e8edff 0, transparent 35%),
+        #f8faff;
+    overflow: hidden;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    color: var(--blue);
+    border: 1px solid #e0e9ff;
+    border-radius: 30px;
+    padding: 9px 15px;
+    font-weight: 700;
+    font-size: 13px;
+    box-shadow: 0 4px 15px rgba(40, 100, 240, 0.05);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 800;
+    letter-spacing: -2.5px;
+    line-height: 1.15;
+    margin-top: 24px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    max-width: 550px;
+    font-size: 17px;
+    color: #6b7890;
+    line-height: 1.8;
+    margin-top: 22px;
+}
+
+.hero-image {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    min-height: 400px;
+    background: linear-gradient(135deg, #c9e9ff, #e8edff);
+    box-shadow: 0 25px 60px rgba(40, 100, 240, 0.12);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+/* Floating card */
+
+.floating-card {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    background: white;
+    border-radius: 18px;
+    padding: 17px 20px;
+    box-shadow: 0 15px 35px rgba(16, 29, 58, 0.15);
+    animation: float 4s ease-in-out infinite;
+}
+
+.floating-icon {
+    width: 42px;
+    height: 42px;
+    background: #e9f2ff;
+    color: var(--blue);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.floating-card strong {
+    display: block;
+    font-size: 14px;
+}
+
+.floating-card small {
+    display: block;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+/* Student info */
+
+.student-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.student-avatars {
+    display: flex;
+}
+
+.student-avatars span {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    border: 3px solid white;
+    margin-left: -10px;
+}
+
+.student-avatars span:first-child {
+    margin-left: 0;
+    background: #2864f0;
+}
+
+.student-avatars span:nth-child(2) {
+    background: #36b9df;
+}
+
+.student-avatars span:nth-child(3) {
+    background: #f4ae43;
+}
+
+.student-info strong {
+    display: block;
+    font-size: 14px;
+}
+
+.student-info small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* ==============================
+   STATISTICS
+================================= */
+
+.stats-section {
+    padding: 35px 0;
+    border-bottom: 1px solid #edf1f7;
+}
+
+.stat-box {
+    padding: 15px;
+}
+
+.stat-number {
+    color: var(--blue);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.stat-label {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* ==============================
+   SECTION GENERAL
+================================= */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-weight: 800;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: clamp(30px, 3.5vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-top: 12px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   JURUSAN
+================================= */
+
+.jurusan-card {
+    height: 100%;
+    background: white;
+    border: 1px solid #edf1f7;
+    border-radius: 22px;
+    padding: 27px;
+    transition: 0.3s ease;
+}
+
+.jurusan-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(16, 29, 58, 0.08);
+    border-color: #d6e3ff;
+}
+
+.jurusan-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.purple {
+    background: #f0eaff;
+    color: #7a43db;
+}
+
+.blue {
+    background: #e8f1ff;
+    color: #2864f0;
+}
+
+.orange {
+    background: #fff0e3;
+    color: #ef8731;
+}
+
+.green {
+    background: #e4f8ed;
+    color: #20a76a;
+}
+
+.jurusan-code {
+    color: #8995a9;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.jurusan-card h5 {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.jurusan-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+.jurusan-link {
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--blue);
+}
+
+.jurusan-link:hover {
+    color: #174ed0;
+}
+
+/* ==============================
+   ALUR PENDAFTARAN
+================================= */
+
+.alur-section {
+    background: var(--light);
+}
+
+.step-card {
+    text-align: center;
+    position: relative;
+    padding: 25px 15px;
+    height: 100%;
+}
+
+.step-number {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 20px;
+    background: white;
+    border: 2px solid #dce7ff;
+    color: var(--blue);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.step-card:hover .step-number {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+    transform: rotate(-5deg) scale(1.08);
+}
+
+.step-card h6 {
+    font-weight: 800;
+}
+
+.step-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* ==============================
+   CTA
+================================= */
+
+.cta-box {
+    background: linear-gradient(120deg, #142750, #2864f0);
+    border-radius: 30px;
+    padding: 55px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.cta-box::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 50px solid rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+    right: -80px;
+    top: -120px;
+    pointer-events: none;
+}
+
+.cta-box h2 {
+    font-weight: 800;
+    font-size: 36px;
+    margin-top: 15px;
+}
+
+.cta-box p {
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+.cta-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 9px 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ==============================
+   FAQ
+================================= */
+
+.faq-section {
+    padding-top: 0;
+}
+
+.accordion-item {
+    border: 1px solid #e9eef6 !important;
+    border-radius: 15px !important;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.accordion-button {
+    padding: 20px;
+    font-weight: 700;
+    background: white;
+    color: var(--navy);
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--blue);
+    background: #f5f8ff;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: #dce7ff;
+}
+
+.accordion-body {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    background: #101d3a;
+    color: white;
+    padding: 55px 0 25px;
+}
+
+.footer-brand {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+footer p,
+footer a {
+    color: #aab7cf;
+    text-decoration: none;
+}
+
+footer p {
+    line-height: 1.8;
+}
+
+footer a:hover {
+    color: white;
+}
+
+footer h6 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 8px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #35435e;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 11px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+.footer-line {
+    border-color: #35435e;
+    margin: 30px 0 20px;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer-bottom p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* ==============================
+   ANIMATION REVEAL
+================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+
+    .hero {
+        padding: 120px 0 70px;
+    }
+
+    .hero-image {
+        margin-top: 45px;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .cta-box {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .cta-box h2 {
+        font-size: 28px;
+    }
+
+    .cta-box {
+        padding: 30px 22px;
+    }
+
+    .section-title {
+        letter-spacing: -1px;
+    }
+
+    .jurusan-card {
+        padding: 22px;
+    }
+}
+
+/* Kurangi animasi jika pengguna mengatur reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
