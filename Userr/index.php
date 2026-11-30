@@ -1,4 +1,3 @@
-
 <?php
 $namaSekolah = "NEXUS SCHOOL";
 $tahunAjaran = "2027 / 2028";
@@ -7,79 +6,6 @@ $statistik = [
     "pendaftar" => "1.250+",
     "kuota" => "480",
     "jurusan" => "4"
-];
-
-$jurusan = [
-    [
-        "nama" => "Rekayasa Perangkat Lunak",
-        "singkatan" => "RPL",
-        "deskripsi" => "Belajar membuat website, aplikasi, software, dan teknologi digital.",
-        "icon" => "bi-code-slash",
-        "warna" => "purple"
-    ],
-    [
-        "nama" => "Teknik Komputer & Jaringan",
-        "singkatan" => "TKJ",
-        "deskripsi" => "Mempelajari jaringan komputer, server, dan teknologi infrastruktur.",
-        "icon" => "bi-router",
-        "warna" => "blue"
-    ],
-    [
-        "nama" => "Desain Komunikasi Visual",
-        "singkatan" => "DKV",
-        "deskripsi" => "Mengembangkan kreativitas melalui desain grafis, visual, dan multimedia.",
-        "icon" => "bi-palette",
-        "warna" => "orange"
-    ],
-    [
-        "nama" => "Teknik Elektronika",
-        "singkatan" => "TE",
-        "deskripsi" => "Mempelajari rangkaian elektronik, perangkat, dan teknologi modern.",
-        "icon" => "bi-cpu",
-        "warna" => "green"
-    ]
-];
-
-$alur = [
-    [
-        "judul" => "Daftar Akun",
-        "deskripsi" => "Buat akun pendaftaran menggunakan email dan data diri."
-    ],
-    [
-        "judul" => "Isi Formulir",
-        "deskripsi" => "Lengkapi identitas dan pilih program keahlian."
-    ],
-    [
-        "judul" => "Upload Berkas",
-        "deskripsi" => "Unggah dokumen yang dibutuhkan untuk pendaftaran."
-    ],
-    [
-        "judul" => "Verifikasi",
-        "deskripsi" => "Data pendaftaran akan diperiksa oleh pihak sekolah."
-    ],
-    [
-        "judul" => "Pengumuman",
-        "deskripsi" => "Lihat hasil seleksi melalui website pendaftaran."
-    ]
-];
-
-$faq = [
-    [
-        "pertanyaan" => "Bagaimana cara mendaftar sebagai siswa baru?",
-        "jawaban" => "Klik tombol Daftar Sekarang, buat akun, lalu lengkapi formulir pendaftaran dan dokumen yang diperlukan."
-    ],
-    [
-        "pertanyaan" => "Apakah pendaftaran bisa dilakukan secara online?",
-        "jawaban" => "Ya, proses pendaftaran dapat dilakukan secara online melalui website PPDB ini."
-    ],
-    [
-        "pertanyaan" => "Apa saja program keahlian yang tersedia?",
-        "jawaban" => "Sekolah menyediakan program RPL, TKJ, DKV, dan Teknik Elektronika."
-    ],
-    [
-        "pertanyaan" => "Bagaimana cara mengetahui hasil seleksi?",
-        "jawaban" => "Informasi hasil seleksi akan disampaikan melalui akun pendaftaran dan pengumuman resmi sekolah."
-    ]
 ];
 ?>
 
@@ -147,7 +73,7 @@ $faq = [
             </ul>
 
             <div class="d-flex gap-2 mt-3 mt-lg-0">
-                <a href="#informasi" class="btn btn-outline-main">
+                <a href="informasi.php" class="btn btn-outline-main">
                     Informasi
                 </a>
 
@@ -162,7 +88,7 @@ $faq = [
 
 
 <!-- HERO SECTION -->
-<section class="hero" id="informasi">
+<section class="hero" id="home">
     <div class="container">
         <div class="row align-items-center">
 
@@ -184,7 +110,7 @@ $faq = [
                 </p>
 
                 <div class="d-flex flex-wrap gap-3 mt-4">
-                    <a href="#daftar" class="btn btn-main">
+                    <a href="daftarsekarang.php" class="btn btn-main">
                         Daftar Sekarang
                         <i class="bi bi-arrow-up-right ms-2"></i>
                     </a>
@@ -214,7 +140,7 @@ $faq = [
                 <div class="hero-image">
 
                     <img src="images/foto-tampilan.jpg.jpeg"
-                            alt="Lingkungan pendidikan sekolah">
+                         alt="Lingkungan pendidikan sekolah">
 
                     <div class="floating-card">
                         <div class="d-flex align-items-center gap-3">
@@ -283,32 +209,61 @@ $faq = [
 
         <div class="row g-4">
 
-            <?php foreach ($jurusan as $item): ?>
-
-                <div class="col-md-6 col-lg-3 reveal">
-                    <div class="jurusan-card">
-
-                        <div class="jurusan-icon <?= $item["warna"] ?>">
-                            <i class="bi <?= $item["icon"] ?>"></i>
-                        </div>
-
-                        <div class="jurusan-code">
-                            <?= $item["singkatan"] ?>
-                        </div>
-
-                        <h5><?= $item["nama"] ?></h5>
-
-                        <p><?= $item["deskripsi"] ?></p>
-
-                        <a href="#daftar" class="jurusan-link">
-                            Selengkapnya
-                            <i class="bi bi-arrow-right ms-1"></i>
-                        </a>
-
+            <div class="col-md-6 col-lg-3 reveal">
+                <div class="jurusan-card">
+                    <div class="jurusan-icon purple">
+                        <i class="bi bi-code-slash"></i>
                     </div>
+                    <div class="jurusan-code">RPL</div>
+                    <h5>Rekayasa Perangkat Lunak</h5>
+                    <p>Belajar membuat website, aplikasi, software, dan teknologi digital.</p>
+                    <a href="daftarsekarang.php" class="jurusan-link">
+                        Selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
                 </div>
+            </div>
 
-            <?php endforeach; ?>
+            <div class="col-md-6 col-lg-3 reveal">
+                <div class="jurusan-card">
+                    <div class="jurusan-icon blue">
+                        <i class="bi bi-router"></i>
+                    </div>
+                    <div class="jurusan-code">TKJ</div>
+                    <h5>Teknik Komputer & Jaringan</h5>
+                    <p>Mempelajari jaringan komputer, server, dan teknologi infrastruktur.</p>
+                    <a href="daftarsekarang.php" class="jurusan-link">
+                        Selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal">
+                <div class="jurusan-card">
+                    <div class="jurusan-icon orange">
+                        <i class="bi bi-palette"></i>
+                    </div>
+                    <div class="jurusan-code">DKV</div>
+                    <h5>Desain Komunikasi Visual</h5>
+                    <p>Mengembangkan kreativitas melalui desain grafis, visual, dan multimedia.</p>
+                    <a href="daftarsekarang.php" class="jurusan-link">
+                        Selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 reveal">
+                <div class="jurusan-card">
+                    <div class="jurusan-icon green">
+                        <i class="bi bi-cpu"></i>
+                    </div>
+                    <div class="jurusan-code">TE</div>
+                    <h5>Teknik Elektronika</h5>
+                    <p>Mempelajari rangkaian elektronik, perangkat, dan teknologi modern.</p>
+                    <a href="daftarsekarang.php" class="jurusan-link">
+                        Selengkapnya <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+            </div>
 
         </div>
     </div>
@@ -333,23 +288,45 @@ $faq = [
 
         <div class="row g-3">
 
-            <?php foreach ($alur as $index => $item): ?>
-
-                <div class="col-6 col-lg reveal">
-                    <div class="step-card">
-
-                        <div class="step-number">
-                            <?= $index + 1 ?>
-                        </div>
-
-                        <h6><?= $item["judul"] ?></h6>
-
-                        <p><?= $item["deskripsi"] ?></p>
-
-                    </div>
+            <div class="col-6 col-lg reveal">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h6>Daftar Akun</h6>
+                    <p>Buat akun pendaftaran menggunakan email dan data diri.</p>
                 </div>
+            </div>
 
-            <?php endforeach; ?>
+            <div class="col-6 col-lg reveal">
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h6>Isi Formulir</h6>
+                    <p>Lengkapi identitas dan pilih program keahlian.</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg reveal">
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h6>Upload Berkas</h6>
+                    <p>Unggah dokumen yang dibutuhkan untuk pendaftaran.</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg reveal">
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h6>Verifikasi</h6>
+                    <p>Data pendaftaran akan diperiksa oleh pihak sekolah.</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg reveal">
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <h6>Pengumuman</h6>
+                    <p>Lihat hasil seleksi melalui website pendaftaran.</p>
+                </div>
+            </div>
 
         </div>
     </div>
@@ -378,7 +355,7 @@ $faq = [
                 </div>
 
                 <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-                    <a href="#" class="btn btn-white">
+                    <a href="daftarsekarang.php" class="btn btn-white">
                         Mulai Pendaftaran
                         <i class="bi bi-arrow-right ms-2"></i>
                     </a>
@@ -413,33 +390,65 @@ $faq = [
 
                 <div class="accordion" id="faqAccordion">
 
-                    <?php foreach ($faq as $index => $item): ?>
-
-                        <div class="accordion-item">
-
-                            <h2 class="accordion-header">
-                                <button class="accordion-button <?= $index != 0 ? 'collapsed' : '' ?>"
-                                        type="button"
-                                        data-bs-toggle="collapse"
-                                        data-bs-target="#faq<?= $index ?>">
-
-                                    <?= $item["pertanyaan"] ?>
-
-                                </button>
-                            </h2>
-
-                            <div id="faq<?= $index ?>"
-                                 class="accordion-collapse collapse <?= $index == 0 ? 'show' : '' ?>"
-                                 data-bs-parent="#faqAccordion">
-
-                                <div class="accordion-body">
-                                    <?= $item["jawaban"] ?>
-                                </div>
-
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq0">
+                                Bagaimana cara mendaftar sebagai siswa baru?
+                            </button>
+                        </h2>
+                        <div id="faq0" class="accordion-collapse collapse show"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Klik tombol Daftar Sekarang, buat akun, lalu lengkapi formulir pendaftaran dan dokumen yang diperlukan.
                             </div>
                         </div>
+                    </div>
 
-                    <?php endforeach; ?>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq1">
+                                Apakah pendaftaran bisa dilakukan secara online?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Ya, proses pendaftaran dapat dilakukan secara online melalui website PPDB ini.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Apa saja program keahlian yang tersedia?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Sekolah menyediakan program RPL, TKJ, DKV, dan Teknik Elektronika.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#faq3">
+                                Bagaimana cara mengetahui hasil seleksi?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse"
+                             data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Informasi hasil seleksi akan disampaikan melalui akun pendaftaran dan pengumuman resmi sekolah.
+                            </div>
+                        </div>
+                    </div>
 
                 </div>
 
